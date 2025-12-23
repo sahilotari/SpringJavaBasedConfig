@@ -12,7 +12,15 @@ public class App
     { 
         ApplicationContext context = new AnnotationConfigApplicationContext(AppConfig.class);
         
-        Desktop  desktop = context.getBean(Desktop.class);
-        desktop.compile();
+        Alien alien = context.getBean(Alien.class);
+        // alien.setAge(21); Dont set here set age in appconfig
+        System.out.println("Age of Alien: " + alien.getAge());
+        alien.code();
+
+
+        // Desktop  desktop = context.getBean(Desktop.class);
+        // desktop.compile();
+        // Desktop  desktop1 = context.getBean(Desktop.class);
+        // desktop1.compile();
     }
 }
